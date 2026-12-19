@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Compiled C11 micro-kernels
+*.dll
+*.so
+*.dylib
+*.exp
+*.lib
+*.obj
+
+# Local datasets and large checkpoints
+data/
+checkpoints/
+*.pt
+*.pth
+*.tritq
