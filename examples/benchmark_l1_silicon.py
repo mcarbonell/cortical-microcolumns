@@ -17,6 +17,7 @@ sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "kernel"))
 
 import build_kernel  # noqa: E402
+
 from cmct import CorticalMicrocolumnBank, L1MicrocolumnKernel  # noqa: E402
 
 
